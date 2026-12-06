@@ -64,3 +64,7 @@ Agent 不支持 skill 的话，把 `SKILL.md` 的内容直接贴进对话开头�
 - `references/troubleshooting.md`：出问题时怎么查原因、要不要回上一门
 - `references/templates.md`：创作简报、设定集、项目记录的模板
 - `references/prompts.md`：可以直接复制的提示词
+
+## 许可证
+
+MIT，可以自由使用、修改和分享。
