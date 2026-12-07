@@ -12,7 +12,21 @@
 
 ## 安装
 
-最简单的方法是直接克隆到 skills 目录：
+**方式一：一行命令安装（推荐）**
+
+在终端里运行：
+
+```bash
+npx skills add lonely-dance-lab/one-person-video-studio
+```
+
+运行后它会问你装给哪个 Agent，用方向键选中你用的（比如 Antigravity、Claude Code），回车确认。它会自动放进对应的 skills 目录，不用手动下载仓库。
+
+需要电脑上装有 Node.js。运行时提示找不到 `npx`，先到 https://nodejs.org 下载安装 Node.js，再运行一次。
+
+**方式二：手动下载**
+
+直接克隆到 skills 目录：
 
 ```bash
 git clone https://github.com/lonely-dance-lab/one-person-video-studio.git ~/.agents/skills/one-person-video-studio
@@ -28,7 +42,9 @@ git clone https://github.com/lonely-dance-lab/one-person-video-studio.git ~/.age
 | Codex CLI | `~/.codex/skills/` |
 | 其他 Agent | 以各自文档里的 skills 目录为准 |
 
-不确定的话，放进 `~/.agents/skills/` 和你用的 Agent 自己的目录各一份。装好后问 Agent 一句「你能看到 one-person-video-studio 这个 skill 吗」，能看到就说明装对了。
+不确定的话，放进 `~/.agents/skills/` 和你用的 Agent 自己的目录各一份。
+
+**装好后检查**：问 Agent 一句「你能看到 one-person-video-studio 这个 skill 吗」，能看到就说明装对了。
 
 Agent 不支持 skill 的话，把 `SKILL.md` 的内容直接贴进对话开头也能用。
 
